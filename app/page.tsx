@@ -1,5 +1,5 @@
 import Photo from '@/components/Photo';
-import { areas, credentials, person, roles, skills } from '@/content/site';
+import { areas, countries, credentials, earlierRoles, person, roles, skills } from '@/content/site';
 
 export default function Home() {
   return (
@@ -28,18 +28,38 @@ export default function Home() {
         ))}
       </section>
 
+      <section className="wrap split international">
+        <h2>International experience</h2>
+        <dl className="countries">
+          {countries.map((c) => (
+            <div key={c.name}><dt>{c.name}</dt><dd>{c.text}</dd></div>
+          ))}
+        </dl>
+      </section>
+
       <section className="wrap split" id="experience">
         <h2>Experience</h2>
+        <div>
         <ol className="roles">
           {roles.map((r) => (
             <li key={r.org}>
               <h3>{r.title}</h3>
-              <p className="org">{r.org}{r.place && `, ${r.place}`}</p>
-              {r.dates && <p className="quiet">{r.dates}</p>}
+              <p className="org">{r.org}</p>
+              <p className="quiet">{r.dates}, {r.place}</p>
               <p className="summary">{r.summary}</p>
             </li>
           ))}
         </ol>
+        <h3 className="earlier-title">Earlier roles</h3>
+        <ul className="earlier">
+          {earlierRoles.map((r) => (
+            <li key={r.org}>
+              <span><strong>{r.title}</strong>, {r.org}</span>
+              <span className="quiet">{r.dates}</span>
+            </li>
+          ))}
+        </ul>
+        </div>
       </section>
 
       <div className="band">

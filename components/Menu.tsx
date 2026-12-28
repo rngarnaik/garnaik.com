@@ -8,7 +8,7 @@ import { person, sections } from '@/content/site';
 const links = [
   { href: '/', title: 'About' },
   { href: '/#experience', title: 'Experience' },
-  ...sections.map((s) => ({ href: `/${s.slug}/`, title: s.title })),
+  ...sections.filter((s) => s.show).map((s) => ({ href: `/${s.slug}/`, title: s.title })),
   { href: '/contact/', title: 'Contact' },
 ];
 

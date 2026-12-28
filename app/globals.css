@@ -47,10 +47,16 @@ h3{font-size:1.25rem;line-height:1.35;font-weight:650}
 .roles li+li,.credentials li+li{border-top:1px solid var(--rule);margin-top:1.75rem;padding-top:1.75rem}
 .org{color:var(--link);font-weight:600}
 .summary{margin-top:.6rem;max-width:42rem}
+.earlier-title{margin-top:3rem;padding-top:1.75rem;border-top:1px solid var(--rule)}
+.earlier{margin-top:.75rem}
+.earlier li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem;padding:.45rem 0}
+.earlier strong{font-weight:600}
 .band{background:var(--band)}
 .skills{display:grid;grid-template-columns:1fr 1fr;gap:2.25rem 2rem}
 dt{font-weight:650;font-size:1.25rem;margin-bottom:.35rem}
 dd{padding:.15rem 0}
+.international{padding-bottom:0}
+.countries{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 2rem}
 .credentials li+li{margin-top:1.1rem;padding-top:1.1rem}
 
 /* Other pages */
@@ -79,4 +85,4 @@ footer a{color:#fff}
   .initials{aspect-ratio:2}
   .areas,.split{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:24rem){.skills{grid-template-columns:1fr}}
+@media (max-width:24rem){.skills,.countries{grid-template-columns:1fr}}
